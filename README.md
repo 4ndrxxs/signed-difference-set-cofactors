@@ -1,5 +1,7 @@
 # Signed difference sets with norm cofactor at most 30
 
+This work is preserved in the [supporting research archive](https://github.com/4ndrxxs/formal-combinatorics/blob/main/archive/README.md#signed-difference-sets).
+
 Which finite abelian groups admit a signed difference set of weight $k$ and off-peak correlation $\lambda$ when $k-\lambda=ps$, $p$ divides the group order, $p$ does not divide $s$, and $1\le s\le30$?
 
 ## Theorem
